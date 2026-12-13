@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-labelledby="title">
+<title id="title">Bedside lamp controls. A cycles through brightness settings. B separates power and brightness.</title>
+<defs>
+  <linearGradient id="shell" x2=".2" y2="1"><stop stop-color="#fffcf4"/><stop offset="1" stop-color="#dddcd1"/></linearGradient>
+  <linearGradient id="rim" x2="1" y2="0"><stop stop-color="#acb6ae"/><stop offset=".23" stop-color="#dadcd2"/><stop offset="1" stop-color="#a4aba6"/></linearGradient>
+  <linearGradient id="dial" x2=".9" y2=".2"><stop stop-color="#132d31"/><stop offset=".42" stop-color="#416060"/><stop offset="1" stop-color="#162e32"/></linearGradient>
+  <g id="panel">
+    <rect x="7" y="19" width="368" height="128" rx="64" fill="#0f262c" opacity=".18"/>
+    <rect y="12" width="368" height="128" rx="64" fill="url(#rim)" stroke="#263e3d" stroke-width="2"/>
+    <rect width="368" height="128" rx="64" fill="url(#shell)" stroke="#263e3d" stroke-width="2"/>
+    <path d="M25 27 Q43 8 66 8 H302" stroke="white" stroke-width="3" fill="none"/>
+  </g>
+  <g id="power" fill="none" stroke-linecap="round" stroke-width="4">
+    <path d="M-10 -13 A17 17 0 1 0 10 -13 M0 -20 V-1"/>
+  </g>
+  <path id="mark" d="M0 -46 V-51" stroke="#203c3c" stroke-width="2.4"/>
+</defs>
+<rect width="600" height="356" fill="#e9e7dd"/><rect x="600" width="600" height="356" fill="#c7ddd6"/>
+<g font-family="Arial, sans-serif" font-weight="bold" fill="#163539">
+  <g font-size="17" letter-spacing="2"><text x="42" y="49">A  /  TOUCH</text><text x="642" y="49">B  /  SWITCH + DIAL</text></g>
+  <g fill="none" stroke="#264746" opacity=".36"><path d="M43 68 H557 M643 68 H1157"/><path d="M300 80 V280 M900 80 V280" stroke-dasharray="5 6"/></g>
+  <use href="#panel" x="116" y="99"/><use href="#panel" x="716" y="99"/>
+  <circle cx="300" cy="163" r="37" fill="none" stroke="#839492" stroke-width="2"/>
+  <use href="#power" x="300" y="163" stroke="#244542"/>
+  <g fill="#264646"><circle cx="370" cy="163" r="4"/><circle cx="387" cy="163" r="4"/><circle cx="404" cy="163" r="4" fill="#abb6ad"/></g>
+  <circle cx="824" cy="166" r="31" fill="#963e1a" stroke="#823d23" stroke-width="2"/>
+  <circle cx="824" cy="159" r="31" fill="#ee683a" stroke="#903919" stroke-width="2"/>
+  <use href="#power" x="824" y="159" stroke="#fff6df"/>
+  <g transform="translate(969 164)">
+    <use href="#mark" transform="rotate(-120)"/><use href="#mark" transform="rotate(-90)"/><use href="#mark" transform="rotate(-60)"/><use href="#mark" transform="rotate(-30)"/><use href="#mark"/><use href="#mark" transform="rotate(30)"/><use href="#mark" transform="rotate(60)"/><use href="#mark" transform="rotate(90)"/><use href="#mark" transform="rotate(120)"/>
+    <circle cy="7" r="37" fill="url(#dial)" stroke="#163638" stroke-width="2"/><circle cy="-3" r="37" fill="#335353" stroke="#122e30" stroke-width="2"/>
+    <path d="M16 -18 L26 -28" stroke="#faf4dc" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g font-size="22" text-anchor="middle"><text x="300" y="311">Off → Low → Mid → High → Off</text><text x="900" y="311">Power  /  Brightness</text></g>
+</g>
+</svg>
